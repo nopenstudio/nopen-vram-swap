@@ -71,3 +71,7 @@ A passing preflight only says a GPU-only experiment has enough apparent headroom
 **Development branch:** [`develop/v0.8.5`](https://github.com/nopenstudio/nopen-vram-swap/tree/develop/v0.8.5) · [Issue #10](https://github.com/nopenstudio/nopen-vram-swap/issues/10) · [Development PR #14](https://github.com/nopenstudio/nopen-vram-swap/pull/14)
 
 NopenOS is planned as a distinct, Linux-zen-based operating system. Python scripts and the present Linux host tools are *research harnesses*, not dependencies being imposed on a future GNU-free NopenOS userland. First stable software release has not been made.
+
+## License
+
+The project standard is [Apache-2.0](LICENSE). Existing MIT grants and file-level MIT notices continue to apply to the material they cover. The original [MIT license text](LICENSES/MIT.txt) and [copyright notice](NOTICE) accompany the source.
