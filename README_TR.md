@@ -36,3 +36,7 @@ ctest --test-dir build -R '^(repository_|v060_isolated_gpu_process_deadline_and_
 ```
 
 Eski Vulkan, NBD ve deneysel swap kodları tarihsel kanıt için korunuyor; yeni ürün yolu değiller. **Bütün kritik işler bitmeden ve ayrı kurtarılabilir donanım kabulü geçilmeden v0.9.0 yayımlanmayacak.**
+
+## Lisans
+
+Proje standardı [Apache-2.0](LICENSE) lisansıdır. Önceden verilen MIT izinleri ve dosya düzeyindeki MIT bildirimleri kapsadıkları içerikte geçerliliğini sürdürür. Kaynakla birlikte [özgün MIT metni](LICENSES/MIT.txt) ve [telif bildirimi](NOTICE) dağıtılır.
