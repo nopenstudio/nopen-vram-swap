@@ -38,3 +38,7 @@ ctest --test-dir build -R '^(repository_|v060_isolated_gpu_process_deadline_and_
 The command above never activates GPU-backed kernel swap. Historical Vulkan/NBD sources and retired workflows remain accessible for reproducibility, not for current product development.
 
 **Release gate: blocked until all critical work orders and separately recoverable hardware tests pass.**
+
+## License
+
+The project standard is [Apache-2.0](LICENSE). Existing MIT grants and file-level MIT notices continue to apply to the material they cover. The original [MIT license text](LICENSES/MIT.txt) and [copyright notice](NOTICE) accompany the source.
