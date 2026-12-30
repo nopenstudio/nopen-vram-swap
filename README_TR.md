@@ -71,3 +71,7 @@ python3 v085/tools/reserved_vram_observe.py --samples 5 --interval-seconds 1
 [Güncel geliştirme](https://github.com/nopenstudio/nopen-vram-swap/tree/develop/v0.8.5) · [Issue #10](https://github.com/nopenstudio/nopen-vram-swap/issues/10) · [PR #14](https://github.com/nopenstudio/nopen-vram-swap/pull/14)
 
 NopenOS, Linux-zen tabanlı ama kendine özgü ve GNU kullanıcı alanına bağımlı olmayan bir işletim sistemi olarak tasarlanıyor. Mevcut Python ve Linux araçları yalnızca geliştirme/test içindir. **İlk kararlı sürüm henüz yayımlanmadı.**
+
+## Lisans
+
+Proje standardı [Apache-2.0](LICENSE) lisansıdır. Önceden verilen MIT izinleri ve dosya düzeyindeki MIT bildirimleri kapsadıkları içerikte geçerliliğini sürdürür. Kaynakla birlikte [özgün MIT metni](LICENSES/MIT.txt) ve [telif bildirimi](NOTICE) dağıtılır.
